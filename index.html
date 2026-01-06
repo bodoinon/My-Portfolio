@@ -3,7 +3,9 @@
 
 <head>
     <meta charset="UTF-8">
-    <link rel="icon" href="image.png" type="image/png">
+    <link rel="icon" href="favicon_optimized.png?v=4" type="image/png" sizes="32x32">
+    <link rel="icon" href="favicon_optimized.png?v=4" type="image/png" sizes="192x192">
+    <link rel="apple-touch-icon" href="favicon_optimized.png?v=4">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nguyen Thai Tu | Cyber Developer Portfolio</title>
     <!-- Bootstrap CSS -->
@@ -237,7 +239,7 @@
         }
 
         .logo-text::after {
-            content: "PHI ANH";
+            content: "THAI TU";
             position: absolute;
             top: 0;
             left: 0;
@@ -924,21 +926,32 @@
 
         /* Skill section enhancements */
         .skills-container {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
             gap: 25px;
         }
 
+        .skills-container .cyber-box {
+            flex: 0 0 calc((100% - 50px) / 3);
+            max-width: calc((100% - 50px) / 3);
+        }
+
         @media (max-width: 991px) {
-            .skills-container {
-                grid-template-columns: repeat(2, 1fr);
+            .skills-container .cyber-box {
+                flex: 0 0 calc((100% - 25px) / 2);
+                max-width: calc((100% - 25px) / 2);
             }
         }
 
         @media (max-width: 575px) {
             .skills-container {
-                grid-template-columns: repeat(2, 1fr);
                 gap: 15px;
+            }
+
+            .skills-container .cyber-box {
+                flex: 0 0 calc((100% - 15px) / 2);
+                max-width: calc((100% - 15px) / 2);
             }
         }
 
@@ -2028,7 +2041,7 @@
                         </div>
                         <div class="footer-social hero-social-icons">
                             <a href="https://github.com/bodoinon" target="_blank"><i class="fab fa-github"></i></a>
-                            <a href="https://discord.com/invite/lephianhdev"><i class="fab fa-discord"></i></a>
+                            <a href="https://discord.gg/TYXjGbMj"><i class="fab fa-discord"></i></a>
                             <a href="https://t.me/thaitung227" target="_blank"><i class="fab fa-telegram"></i></a>
                         </div>
                     </div>
@@ -2170,7 +2183,7 @@
         <div class="container">
             <div class="section-title" data-aos="fade-up">
                 <h2 class="glitch-effect" data-text="My Skills">My Skills</h2>
-                <p>These are the technologies and frameworks I use to bring ideas to life.</p>
+                <p>Tools and methodologies for Pentesting and Blue Team operations.</p>
             </div>
 
             <div class="skills-container">
@@ -2183,9 +2196,9 @@
                             <div class="cyber-corner corner-br"></div>
                         </div>
                         <div class="skill-icon">
-                            <img src="spring_boot_logo.svg" alt="Spring Boot">
+                            <img src="burpsuite_logo.svg" alt="Burpsuite">
                         </div>
-                        <div class="skill-title">Spring Boot</div>
+                        <div class="skill-title">Burpsuite</div>
                         <div class="skill-percentage">
                             <div>Proficiency</div>
                             <span>95%</span>
@@ -2205,9 +2218,9 @@
                             <div class="cyber-corner corner-br"></div>
                         </div>
                         <div class="skill-icon">
-                            <img src="fastapi_logo.svg" alt="FastAPI">
+                            <img src="kalilinux_logo.svg" alt="Kali Linux">
                         </div>
-                        <div class="skill-title">FastAPI</div>
+                        <div class="skill-title">Kali Linux</div>
                         <div class="skill-percentage">
                             <div>Proficiency</div>
                             <span>90%</span>
@@ -2227,9 +2240,9 @@
                             <div class="cyber-corner corner-br"></div>
                         </div>
                         <div class="skill-icon">
-                            <img src="html_logo.svg" alt="HTML5">
+                            <img src="Metasploit_logo.svg" alt="Metasploit">
                         </div>
-                        <div class="skill-title">HTML 5</div>
+                        <div class="skill-title">Metasploit</div>
                         <div class="skill-percentage">
                             <div>Proficiency</div>
                             <span>85%</span>
@@ -2249,9 +2262,9 @@
                             <div class="cyber-corner corner-br"></div>
                         </div>
                         <div class="skill-icon">
-                            <img src="css_logo.svg" alt="CSS3">
+                            <img src="openvas_logo.svg" alt="OpenVAS">
                         </div>
-                        <div class="skill-title">CSS 3</div>
+                        <div class="skill-title">OpenVAS</div>
                         <div class="skill-percentage">
                             <div>Proficiency</div>
                             <span>80%</span>
@@ -2271,9 +2284,9 @@
                             <div class="cyber-corner corner-br"></div>
                         </div>
                         <div class="skill-icon">
-                            <img src="nodejs_logo.svg" alt="NodeJS">
+                            <img src="nmap_logo.svg" alt="Nmap">
                         </div>
-                        <div class="skill-title">NodeJS</div>
+                        <div class="skill-title">Nmap</div>
                         <div class="skill-percentage">
                             <div>Proficiency</div>
                             <span>85%</span>
@@ -2284,27 +2297,7 @@
                     </div>
                 </div>
 
-                <div class="cyber-box" data-aos="fade-up" data-aos-delay="600">
-                    <div class="cyber-box-inner skill-item">
-                        <div class="cyber-box-corners">
-                            <div class="cyber-corner corner-tl"></div>
-                            <div class="cyber-corner corner-tr"></div>
-                            <div class="cyber-corner corner-bl"></div>
-                            <div class="cyber-corner corner-br"></div>
-                        </div>
-                        <div class="skill-icon">
-                            <img src="tensorflow_logo.svg" alt="TensorFlow">
-                        </div>
-                        <div class="skill-title">TensorFlow</div>
-                        <div class="skill-percentage">
-                            <div>Proficiency</div>
-                            <span>90%</span>
-                        </div>
-                        <div class="skill-level">
-                            <div class="skill-level-bar" data-width="90%"></div>
-                        </div>
-                    </div>
-                </div>
+
             </div>
         </div>
     </section>
@@ -2363,15 +2356,16 @@
                                 <div class="cyber-corner corner-bl"></div>
                                 <div class="cyber-corner corner-br"></div>
                             </div>
-                            <h3>Experience</h3>
+                            <h3>Certificate</h3>
                             <div class="timeline">
                                 <div class="timeline-item" id="exp-item-1">
                                     <div class="timeline-content">
                                         <span class="timeline-date">2020 - 2023</span>
-                                        <h4>Graphic Designer & Video Editor</h4>
+                                        <h4>Certified Phishing Prevention Specialist (CPPS)</h4>
                                         <h5>Freelancer</h5>
-                                        <p>Efficiently manage a fanpage and two social media accounts, with a strong
-                                            focus on continuous growth and the flexibility to scale services</p>
+                                        <p><a
+                                                href="https://academy.hackandfix.com/certificate-page/?user=19068&course=53700">https://academy.hackandfix.com/certificate-page/?user=19068&course=53700</a>
+                                        </p>
                                     </div>
                                 </div>
                                 <div class="timeline-item" id="exp-item-2">
@@ -2437,7 +2431,7 @@
                             <div class="contact-box-inner">
                                 <i class="fab fa-discord"></i>
                                 <h4>Discord</h4>
-                                <a href="#">lephianh</a>
+                                <a href="#">gentleman9582</a>
                             </div>
                         </div>
                     </div>
@@ -2495,7 +2489,7 @@
                 <p>Creating innovative backend and AI solutions</p>
                 <div class="footer-social">
                     <a href="https://github.com/bodoinon" target="_blank"><i class="fab fa-github"></i></a>
-                    <a href="https://discord.com/invite/lephianhdev"><i class="fab fa-discord"></i></a>
+                    <a href="https://discord.gg/TYXjGbMj"><i class="fab fa-discord"></i></a>
                     <a href="https://t.me/thaitung227" target="_blank"><i class="fab fa-telegram"></i></a>
                 </div>
                 <div class="footer-links">
